@@ -2,7 +2,7 @@
 
 把 **Windows 和 macOS** 的鼠标光标变成一只小猫。移动时它追着红点跑，拖动时抱住毛线球，停一会儿就蜷起来打盹。
 
-**[下载追光猫](#下载)**　·　[挑一只猫](#六款皮肤)
+**[下载追光猫](#下载)**　·　[看 10 秒演示](#操作演示)　·　[挑一只猫](#六款皮肤)
 
 ![六只小猫依次扑向红点、转身追跑、拖动毛线球，最后一起蜷起来打盹](assets/preview.gif)
 
@@ -15,6 +15,16 @@
 | macOS 13 及以上 · Apple 芯片（M 系列） | **[Mac 版](https://github.com/chicken2-5/ChasingLightCat/releases/download/v1.8.6/ChasingLightCat-1.8.6-macOS-arm64.zip)** | [1.8.6](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.6) |
 
 大多数 Windows 电脑选 **x64**。拿不准时，在「设置 → 系统 → 系统信息」里查看「系统类型」。如果写着“基于 ARM 的处理器”，请选择 **ARM64**。
+
+## 操作演示
+
+用猫爪勾掉「陪小猫玩」，划选「一起打个盹」，再拖着毛线球画一颗心。猜猜它最后睡在哪儿？
+
+[![狸花猫追着红点跑，用肉垫勾选待办，划选时让开，最后在画好的爱心里打盹](assets/demo.gif)](https://github.com/chicken2-5/ChasingLightCat/raw/refs/heads/main/assets/demo.mp4)
+
+**[下载高清 MP4](https://github.com/chicken2-5/ChasingLightCat/raw/refs/heads/main/assets/demo.mp4)**　·　10.5 秒，1080p，60 帧/秒
+
+这段回放录自 Mac 版的独立演示窗口。爱心是用便签里的画笔画的，平时拖动鼠标不会留下笔迹。
 
 ## 六款皮肤
 
