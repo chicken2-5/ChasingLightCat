@@ -2,11 +2,18 @@
 
 移动鼠标，小猫追着红点跑。按住拖动，它会抱住一团毛线。停一会儿，它就蜷起来睡觉，偶尔抖抖耳朵。
 
-**[下载追光猫 1.8.3 · Mac 版](https://github.com/chicken2-5/ChasingLightCat/releases/download/v1.8.3/ChasingLightCat-1.8.3-macOS-arm64.zip)**　[查看六款皮肤](assets/skins.png)　[版本说明](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.3)
+**[下载追光猫 1.8.3 · Mac 版](https://github.com/chicken2-5/ChasingLightCat/releases/download/v1.8.3/ChasingLightCat-1.8.3-macOS-arm64.zip)**　[版本说明](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.3)
 
 适用于配备 Apple 芯片的 Mac（M 系列），需要 macOS 13 或更高版本。安装包约 1.1 MB。
 
-![六只小猫依次伸爪、追光、拖毛线球和入睡，下方展示猫爪、文字、缩放与放大镜光标](assets/preview.gif)
+![追光猫六款皮肤预览。黑猫、狸花猫、橘猫、三花猫、奶牛猫和暹罗猫的追光、睡姿与专属光标](assets/skins.png)
+
+<details>
+<summary>展开看六只小猫追光、玩毛线球和打盹</summary>
+
+![六只小猫依次伸爪、追光、拖毛线球和入睡](assets/preview.gif)
+
+</details>
 
 ## 安装
 
@@ -14,7 +21,7 @@
 2. 从「应用程序」打开追光猫。看到屏幕顶部菜单栏里的猫咪，就可以开始用了。
 3. 点击菜单栏猫咪，在「小猫皮肤」里挑一只喜欢的猫。想让它每次登录都出现，勾选「登录时自动启动」。
 
-本版采用本地临时签名，尚未经过 Apple 公证。若 macOS 提示无法验证开发者，请先核对下载来源与下方校验值，再参阅 [Apple 的安全打开说明](https://support.apple.com/zh-cn/102445)。
+本版采用本地临时签名，尚未经过 Apple 公证。若 macOS 提示无法验证开发者，请先确认下载来源，再参阅 [Apple 的安全打开说明](https://support.apple.com/zh-cn/102445)。
 
 ## 试试这些动作
 
@@ -34,11 +41,3 @@
 - **按应用调整。** 有些应用会自行绘制指针，或无法提供选区信息。若空白拖动被误判，在「箭头划选」中为当前应用停用识别。
 - **保留系统指针。** 如果更习惯原来的箭头，勾选「保留系统指针」，小猫会在旁边跟随。
 - **暂停或移除。** 点击菜单里的「暂停小猫」或「退出追光猫」即可恢复系统指针。卸载前取消登录启动，退出后将应用移至废纸篓。
-
-## 校验下载
-
-在终端中输入 `shasum -a 256`，加一个空格，把下载的 ZIP 拖到终端窗口，按回车。结果应为
-
-```text
-68288e9aec87e91e2ccc024cc00895767916e11f8fad8f43a3eac14660e317b0
-```
