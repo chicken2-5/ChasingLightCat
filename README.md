@@ -2,7 +2,7 @@
 
 移动鼠标，小猫追着红点跑。按住拖动，它会抱住一团毛线。停一会儿，它就蜷起来睡觉，偶尔抖抖耳朵。
 
-**[下载追光猫 1.8.4 · Mac 版](https://github.com/chicken2-5/ChasingLightCat/releases/download/v1.8.4/ChasingLightCat-1.8.4-macOS-arm64.zip)**　[版本说明](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.4)
+**[下载追光猫 1.8.6 · Mac 版](https://github.com/chicken2-5/ChasingLightCat/releases/download/v1.8.6/ChasingLightCat-1.8.6-macOS-arm64.zip)**　[版本说明](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.6)
 
 适用于配备 Apple 芯片的 Mac（M 系列），需要 macOS 13 或更高版本。安装包约 1.1 MiB。
 
@@ -15,15 +15,17 @@
 
 </details>
 
-## 1.8.4 更新了什么
+## 1.8.6 更新了什么
 
-这次更新降低了追光猫的 CPU 和内存占用。指向链接或文字时，定型的光标可以直接跟着鼠标移动，无需反复重画。小猫睡着后会降低刷新频率，照样会呼吸、抖耳朵、甩尾巴。
+- **打盹时少唤醒处理器。** 平稳呼吸时，主定时器从每秒触发 24 次降到 8 次，抖耳朵、甩尾巴时再提速。移动或按下鼠标会立即恢复跟踪。
+- **移动和拖动时少做重复绘制。** 小猫沿窗口边缘移动时可以复用相同的光标画面。毛线球的纹理只需绘制一次，拖动时仍会滚动。
+- **给系统弹窗让路。** 检测到指针上方有挡住小猫的弹窗时，追光猫会暂时收起并交还系统指针。移出弹窗或弹窗关闭后恢复，按住鼠标时会等到松手。
 
-在一台 60 Hz 的 M5 Mac 上，指针仍每秒跟踪约 60 次，普通奔跑时猫身每秒重画约 30 次。想让小猫占用更少资源，可以在「小猫大小」里选「迷你」。[查看性能测试与更新说明](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.4)
+在一台 60 Hz 的 M5 Mac 上分别运行 1.8.5 和 1.8.6，回放相同的 15 个场景。新版平均每秒中断唤醒次数减少约 41%，执行的指令数减少约 25%，移动时仍保持每秒约 60 次跟踪。进程估算功率随测试方式波动。[查看测试条件与完整更新说明](https://github.com/chicken2-5/ChasingLightCat/releases/tag/v1.8.6)
 
 ## 安装与升级
 
-1. 下载 `ChasingLightCat-1.8.4-macOS-arm64.zip` 并解压。**从旧版升级时**，先点击菜单栏里的猫咪，选择「退出追光猫」。
+1. 下载 `ChasingLightCat-1.8.6-macOS-arm64.zip` 并解压。**从旧版升级时**，先点击菜单栏里的猫咪，选择「退出追光猫」。
 2. 把 **追光猫.app** 拖入「应用程序」。如果已安装旧版，选择「替换」，再从「应用程序」打开追光猫。
 3. 点击菜单栏里的猫咪，在「小猫皮肤」中换肤。想让它每次登录都出现，勾选「登录时自动启动」。
 
